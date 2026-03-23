@@ -1,0 +1,255 @@
+body {
+    margin: 0;
+    font-family: Arial;
+}
+
+/* ✅ NAVBAR */
+.navbar {
+    background: #0e0e54;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links a {
+    color: white;
+    margin-left: 25px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.logo img {
+    height: 45px;
+}
+
+/* ✅ BACKGROUND SECTION */
+.roadmap-section {
+    margin-top: 10px;
+    background: url("rodmap4.png") no-repeat center center;
+    background-size: cover;
+    padding-top: 20px;
+    padding-bottom: 60px;
+}
+
+/* 🔥 PROGRESS BOX */
+.progress-box {
+    width: 80%;
+    margin: 0 auto 40px auto;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 15px;
+    text-align: center;
+    color: white;
+    backdrop-filter: blur(6px);
+}
+
+.progress-wrapper {
+    width: 90%;
+    height: 12px;
+    background: #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 20px auto 15px auto;
+}
+
+.progress-bar {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(to right, gold, #e6b800);
+    transition: 0.4s ease;
+}
+
+.progress-text {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* ROADMAP */
+.roadmap-container {
+    position: relative;
+    height: 100vh;
+    min-height: 85vh;
+    padding-top: 10px;
+}
+
+/* BUTTONS */
+.roadmap-btn {
+    position: absolute;
+    display: flex;
+    align-items: center;
+    padding: 0px 35px;
+    border-radius: 50px;
+    width: 330px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.roadmap-btn:hover {
+    transform: translateY(-4px);
+}
+
+/* ICON */
+.icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    margin-right: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+/* Completed */
+.completed {
+    background: linear-gradient(to bottom, #ff822f, #e7c879);
+}
+
+.completed .icon {
+    background: #39d353;
+    color: white;
+}
+
+.completed .icon::before {
+    content: "✔";
+}
+
+/* Current */
+.current-level {
+    background: linear-gradient(to right, #4cf888, #1d9705);
+    color: white;
+}
+
+.current-level .icon {
+    background: white;
+    color: #0072ff;
+}
+
+.current-level .icon::before {
+    content: "✔";
+}
+
+/* Locked */
+.locked-btn {
+    background: #2e2e2e;
+    color: #aaa;
+    cursor: not-allowed;
+}
+
+.locked-btn .icon {
+    background: #444;
+    color: white;
+}
+
+.locked-btn .icon::before {
+    content: "🔒";
+}
+
+/* ========================= */
+/* 🔥 PREMIUM MODAL DESIGN  */
+/* ========================= */
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(8px);
+    justify-content: center;
+    align-items: center;
+    animation: fadeIn 0.3s ease;
+}
+
+.modal-content {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 35px;
+    border-radius: 20px;
+    width: 410px;
+    text-align: center;
+    transform: scale(0.8);
+    opacity: 0;
+    animation: popIn 0.3s ease forwards;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.4);
+    transition: 0.3s ease;
+}
+
+.modal-content:hover {
+    box-shadow: 0 30px 70px rgba(0,0,0,0.5);
+}
+
+/* 🔥 Animation */
+@keyframes popIn {
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* ========================= */
+/* LINK ALIGNMENT SECTION    */
+/* ========================= */
+
+.link-container {
+    width: 100%;
+    margin-top: 25px;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 170px 1fr;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.row label {
+    font-size: 18px;
+    text-align: right;
+    padding-right: 15px;
+}
+
+/* 🔥 PREMIUM BUTTON STYLE */
+.row button {
+    width: 140px;
+    padding: 8px 0;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #1a1a5e, #2a2a9f);
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.row button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 255, 0.4);
+}
+
+/* Click effect */
+.row button:active {
+    transform: scale(0.95);
+}
+
+/* Modal bottom buttons */
+.modal-content button {
+    margin: 15px 10px 0 10px;
+    padding: 10px 20px;
+    background: linear-gradient(135deg, #0e0e54, #1f1f8a);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.modal-content button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Career Path Comparison</title>
+    <link rel="stylesheet" href="comparison.css">
+</head>
+<body>
+
+<!-- ✅ NAVBAR -->
+<header class="navbar">
+    <div class="logo">
+        <img src="l3.png" alt="Logo">
+    </div>
+
+    <nav class="nav-links">
+        <a href="#">Resume Intelligence</a>
+        <a href="#">Skill Gap Insights</a>
+        <a href="#">Career Navigator</a>
+        <a href="#">Growth Roadmap</a>
+        <a href="#">Career Path Explorer</a>
+        <a href="#">Profile</a>
+    </nav>
+</header>
+
+<div class="filters">
+    <select id="degree">
+        <option value="">Select Degree</option>
+        <option>B.Tech</option>
+        <option>BBA</option>
+        <option>BSc</option>
+    </select>
+
+    <select id="domain">
+    <option value="">Select Interest Domain</option>
+    <option value="Tech">Tech</option>
+    <option value="Business">Business</option>
+    <option value="Entertainment">Entertainment & Performing Arts</option>
+    </select>
+
+    <button onclick="loadCareers()">Show Careers</button>
+</div>
+
+<div id="careerSelection" class="hidden">
+    <select id="career1"></select>
+    <select id="career2"></select>
+    <button onclick="compareCareers()">Compare</button>
+</div>
+
+<div id="comparisonSection" class="hidden">
+    <div class="card-container">
+        <div class="card" id="card1"></div>
+        <div class="card" id="card2"></div>
+    </div>
+
+    <div class="chart-wrapper">
+    <canvas id="salaryChart"></canvas>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="comparison.js"></script>
+
+</body>
+</html>

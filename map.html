@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>SQL Roadmap</title>
+<link rel="stylesheet" href="mapstyle.css">
+</head>
+
+<body>
+
+<!-- ✅ NAVBAR -->
+<header class="navbar">
+    <div class="logo">
+        <img src="l3.png" alt="Logo">
+    </div>
+
+    <nav class="nav-links">
+        <a href="#">Resume Intelligence</a>
+        <a href="#">Skill Gap Insights</a>
+        <a href="#">Career Navigator</a>
+        <a href="#">Growth Roadmap</a>
+        <a href="#">Career Path Explorer</a>
+        <a href="#">Profile</a>
+    </nav>
+</header>
+
+<!-- ✅ ROADMAP SECTION WITH BACKGROUND -->
+<div class="roadmap-section">
+
+    <!-- 🔥 PROGRESS BOX -->
+    <div class="progress-box">
+        <h2>SQL Learning Progress</h2>
+
+        <div class="progress-wrapper">
+            <div class="progress-bar" id="progressBar"></div>
+        </div>
+
+        <div class="progress-text" id="progressText">0%</div>
+    </div>
+
+    <!-- ROADMAP BUTTONS -->
+    <div class="roadmap-container">
+
+        <div class="roadmap-btn completed" data-level="1" style="top: 5%; left: 15%;">
+            <div class="icon"></div>
+            <div>
+                <h3>1. Intro to SQL</h3>
+                <p>Completed</p>
+            </div>
+        </div>
+
+        <div class="roadmap-btn completed" data-level="2" style="top: 15%; left: 55%;">
+            <div class="icon"></div>
+            <div>
+                <h3>2. SELECT Queries</h3>
+                <p>Completed</p>
+            </div>
+        </div>
+
+        <div class="roadmap-btn current-level" data-level="3" style="top: 25%; left: 15%;">
+            <div class="icon"></div>
+            <div>
+                <h3>3. WHERE Clause</h3>
+                <p>Current Level</p>
+            </div>
+        </div>
+
+        <div class="roadmap-btn locked-btn" data-level="4" style="top: 35%; left: 55%;">
+            <div class="icon"></div>
+            <div>
+                <h3>4. ORDER BY & LIMIT</h3>
+                <p>Locked</p>
+            </div>
+        </div>
+
+        <div class="roadmap-btn locked-btn" data-level="5" style="top: 45%; left: 15%;">
+            <div class="icon"></div>
+            <div>
+                <h3>5. GROUP BY</h3>
+                <p>Locked</p>
+            </div>
+        </div>
+
+        <div class="roadmap-btn locked-btn" data-level="6" style="top: 55%; left: 55%;">
+            <div class="icon"></div>
+            <div>
+                <h3>6. SQL JOINS</h3>
+                <p>Locked</p>
+            </div>
+        </div>
+
+        <div class="roadmap-btn locked-btn" data-level="7" style="top: 65%; left: 15%;">
+            <div class="icon"></div>
+            <div>
+                <h3>7. Subqueries</h3>
+                <p>Locked</p>
+            </div>
+        </div>
+
+        <div class="roadmap-btn locked-btn" data-level="8" style="top: 75%; left: 55%;">
+            <div class="icon"></div>
+            <div>
+                <h3>8. FINAL QUIZ</h3>
+                <p>Locked</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- ✅ MODAL -->
+<div id="levelModal" class="modal">
+    <div class="modal-content">
+        <h2 id="modalTitle"></h2>
+        <div id="modalBody"></div>
+        <button id="completeBtn">Mark as Complete</button>
+        <button onclick="closeModal()">Close</button>
+    </div>
+</div>
+
+<script src="scriptmap.js"></script>
+</body>
+</html>

@@ -1,0 +1,255 @@
+/* ================= GLOBAL ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background-color: #f9fafc;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ================= NAVBAR (FROM CODE 2 STYLE) ================= */
+.navbar {
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #060644; /* dark blue */
+  padding: 0 60px;
+}
+
+.logo-img {
+  height: 55px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 14px;
+}
+
+.nav-links button {
+  padding: 10px 22px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  border: 1px solid #ffffff40;
+  background: transparent;
+  color: #ffffff;
+  transition: 0.3s;
+}
+
+.nav-links button:hover {
+  background: #6a5acd;
+  border-color: #6a5acd;
+}
+
+/* ================= HERO (UNCHANGED FROM CODE 1) ================= */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 60px;
+  gap: 40px;
+}
+
+.hero-text {
+  max-width: 520px;
+}
+
+.hero-text h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+  color: #1f2937;
+}
+
+.hero-text p {
+  font-size: 17px;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.primary {
+  background: #3b5bdb;
+  color: white;
+  padding: 12px 26px;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.primary:hover {
+  transform: translateY(-2px);
+}
+
+.hero-img img {
+  width: 420px;
+  max-width: 100%;
+}
+
+.nav-links a{
+  text-decoration: none;
+  padding: 8px 18px;
+  margin-left: 10px;
+  border-radius: 6px;
+  font-weight: 500;
+  transition: 0.3s;
+  display: inline-block;
+}
+
+.register{
+  background: #3b5bdb;
+  color: white;
+}
+
+.register:hover{
+  opacity: 0.9;
+}
+
+.login{
+  background: transparent;
+  background: #3b5bdb;
+  border: 1px solid #3b5bdb;
+  color: white;
+}
+
+.login:hover{
+  background: #3b5bdb;
+  color: white;
+}
+
+
+/* ================= MODULES (UNCHANGED) ================= */
+.module {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  padding: 50px 60px;
+  border-bottom: 1px solid #eee;
+}
+
+.module img {
+  width: 320px;
+}
+
+.module h2 {
+  font-size: 28px;
+  margin-bottom: 12px;
+  color: #1f2937;
+}
+
+.module p {
+  font-size: 16px;
+  color: #555;
+  max-width: 520px;
+}
+
+.reverse {
+  flex-direction: row-reverse;
+  background: #f4f6ff;
+}
+
+/* ================= FOOTER (INSPIRED BY CODE 2) ================= */
+.footer {
+  background: #060644;
+  color: #cfd3e3;
+  padding: 60px 80px 30px;
+  margin-top: 80px;
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.footer-left h2 {
+  color: white;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.footer-left p {
+  max-width: 420px;
+  font-size: 14px;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.footer-links a {
+  color: #cfd3e3;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  color: #f5c518;
+}
+
+.footer-bottom {
+  margin-top: 30px;
+  border-top: 1px solid #ffffff20;
+  padding-top: 15px;
+  font-size: 13px;
+  color: #aeb4d6;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  .hero,
+  .module,
+  .reverse {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-img img,
+  .module img {
+    width: 260px;
+  }
+
+  .navbar {
+    padding: 0 30px;
+  }
+
+  .hero,
+  .module {
+    padding: 40px 30px;
+  }
+}
+/* ================= FULL WIDTH BOTTOM IMAGE (FROM CODE 2) ================= */
+
+.intro-section {
+  width: 100%;
+  height: 100vh;        /* full screen height */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+  margin-top: -40px;    /* adjust if needed */
+  background: #f9fafc;
+}
+
+.intro-image {
+  width: 100%;
+  height: 100%;
+}
+
+.intro-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;   /* shows entire image */
+  display: block;
+}
